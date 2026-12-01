@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="stylesheet" href="../style.css" />
+    <script src="../script.js"></script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">
+        <a href="../index.html"><img src="../img/logo.png" alt="Logo" /></a>
+      </div>
+      <div class="nav">
+        <a href="../index.html">Главная</a>
+        <a href="../practice.html">Практика</a>
+        <a href="../contact.html">Контакты</a>
+      </div>
+    </header>
+    <main class="page">
+      <div class="container" id="section">
+        <h2>разделы</h2>
+        <li><a href="./practice-html.html">html</a></li>
+        <li><a href="./practice-css.html">css</a></li>
+        <li><a href="./practice-js.html">js</a></li>
+      </div>
+      <div class="main-section">
+        <h2>CSS</h2>
+        <p>
+          .header {<br />
+          display: flex; <br />
+          justify-content: space-between; <br />
+          align-items: center; <br />
+          padding: 1rem; <br />
+          background-color: #f0f0f0; <br />
+          } <br />
+          <br />
+          .logo img { <br />
+          height: 50px; <br />
+          } <br /><br />
+          .nav a {<br />
+          margin-left: 1rem;<br />
+          text-decoration: none;<br />
+          color: #333;<br />
+          }<br /><br />
+          .page {<br />
+          display: grid;<br />
+          grid-template-columns: 200px 1fr 200px;<br />
+          gap: 20px; padding: 20px;<br />
+          }<br /><br />
+          .container,<br />
+          .main-section {<br />
+          padding: 20px;<br />
+          background: linear-gradient(to bottom right, #80ff7d, #a83af2);<br />
+          border-radius: 5px; }
+        </p>
+      </div>
+      <div class="container" id="clue">
+        <h2>Подсказка</h2>
+        <p>
+          <br />
+          <em>flex;</em> ставит элементы в одну линию <br /><br />
+          <em>space-between;</em> раздвигает их к левому и правому краям
+          <br /><br />
+          <em>align-items: center;</em> выравнивает элементы по вертикали
+          <br /><br />
+          <em>padding: 1rem; </em> внутренний отступ шапки <br /><br />
+          <em>background-color: #f0f0f0; </em> цвет фона <br /><br />
+          <em>height: 50px; </em> высота картинки <br /><br />
+          <em>margin-left: 1rem; </em> расстояние слева от каждой ссылки
+          <br /><br />
+          <em>text-decoration: none; </em> убирает подчёркивание <br /><br />
+          <em>color: #333; </em> цвет текста <br /><br />
+          <em>display: grid; </em> включает сетку <br /><br />
+          <em>grid-template-columns: 200px 1fr 200px; </em> левая колонка —
+          200px, центральная занимает свободное место, правая колонка — 200px
+          <br /><br />
+          <em>gap: 20px; </em> расстояние между колонками <br /><br />
+          <em>padding: 20px; </em> отступ от краёв страницы до колонок
+          <br /><br />
+          <em>padding: 20px; </em> отступ внутри каждого блока <br /><br />
+          <em
+            >background: linear-gradient(to bottom right, #80ff7d, #a83af2);
+          </em>
+          градиент от верхнего левого угла к нижнему правому <br /><br />
+          <em>border-radius: 5px; </em> скругление углов <br /><br />
+        </p>
+      </div>
+    </main>
+  </body>
+</html>

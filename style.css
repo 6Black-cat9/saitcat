@@ -1,0 +1,33 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem;
+  background-color: #f0f0f0;
+}
+
+.logo img {
+  height: 50px;
+}
+
+.nav a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #333;
+}
+.page {
+  display: grid;
+  grid-template-columns: 150px 1fr 30%;
+  gap: 10px;
+  padding: 10px;
+}
+.container,
+.main-section {
+  padding: 20px;
+  background: linear-gradient(to bottom right, #80ff7d, #a83af2);
+  border-radius: 5px;
+}
+em {
+  color: #ff0000;
+  font-weight: bold;
+}
